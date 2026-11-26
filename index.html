@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>فاتورتي – فاتورة احترافية بالعربي في دقيقة</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--desk:#dde5ec;--panel:#f6f9fb;--ink:#14213d;--muted:#5b6b82;--line:#c9d4de;--brand:#0f766e;--brandtxt:#fff;--field:#fff;
+color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--desk:#0d141c;--panel:#162231;--ink:#e8eef5;--muted:#93a4b8;--line:#2a3b50;--brand:#2dd4bf;--brandtxt:#06201d;--field:#0f1a27;color-scheme:dark}}
+:root[data-theme="dark"]{--desk:#0d141c;--panel:#162231;--ink:#e8eef5;--muted:#93a4b8;--line:#2a3b50;--brand:#2dd4bf;--brandtxt:#06201d;--field:#0f1a27;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--desk);color:var(--ink);font:400 16px/1.6 "IBM Plex Sans Arabic",Tahoma,Arial,sans-serif;background-color:var(--desk)}
+header{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;padding:20px 24px 4px;max-width:1200px;margin:auto}
+header h1{margin:0;font-size:28px;font-weight:700;letter-spacing:0}
+header p{margin:0;color:var(--muted)}
+main{display:grid;grid-template-columns:minmax(300px,420px) 1fr;gap:24px;max-width:1200px;margin:auto;padding:16px 24px 40px;align-items:start}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px}
+.panel h2{font-size:15px;margin:18px 0 8px;font-weight:700}
+.panel h2:first-child{margin-top:0}
+label{display:block;font-size:13px;color:var(--muted);margin:10px 0 3px}
+input,select,textarea{width:100%;font:inherit;color:var(--ink);background:var(--field);border:1px solid var(--line);border-radius:8px;padding:8px 10px}
+input:focus-visible,select:focus-visible,textarea:focus-visible,button:focus-visible,a:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.row3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px}
+.item{border:1px solid var(--line);border-radius:10px;padding:10px;margin-bottom:8px;background:var(--field)}
+.item input{background:var(--panel)}
+.item .r{display:grid;grid-template-columns:1fr 1fr auto;gap:8px;margin-top:6px;align-items:end}
+.item label{margin:0 0 2px}
+button,.btn{font:inherit;cursor:pointer;border-radius:8px;border:1px solid var(--line);background:var(--field);color:var(--ink);padding:8px 14px;text-decoration:none;display:inline-block;text-align:center}
+.primary{background:var(--brand);color:var(--brandtxt);border-color:var(--brand);font-weight:700}
+.del{color:#b42318;padding:8px 10px}
+.bar{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}
+.bar>*{flex:1 1 140px}
+.wrap{overflow-x:auto}
+.sheet{background:#fff;color:#14213d;width:100%;max-width:794px;min-height:560px;margin:auto;padding:36px 38px;border-radius:4px;box-shadow:0 1px 3px rgba(0,0,0,.18),0 12px 32px rgba(0,0,0,.14);border-top:8px solid #0f766e}
+.sheet .top{display:flex;justify-content:space-between;gap:16px;align-items:flex-start;flex-wrap:wrap}
+.sheet h3{margin:0;font-size:30px;font-weight:700;color:#0f766e}
+.sheet .meta{color:#5b6b82;font-size:14px;text-align:left}
+.sheet .party{margin-top:26px;display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.sheet .party small{color:#5b6b82;display:block;font-size:12px}
+.sheet .party b{font-size:17px}
+.sheet table{width:100%;border-collapse:collapse;margin-top:26px;font-size:15px}
+.sheet th{background:#eef4f3;text-align:right;padding:8px 10px;font-weight:700;font-size:13px}
+.sheet td{padding:9px 10px;border-bottom:1px solid #e3eaee;vertical-align:top}
+.sheet .n{text-align:left;white-space:nowrap}
+.tot{margin:20px 0 0 auto;width:min(100%,300px);font-size:15px}
+.tot div{display:flex;justify-content:space-between;padding:5px 0}
+.tot .g{border-top:2px solid #14213d;margin-top:6px;padding-top:10px;font-size:20px;font-weight:700;color:#0f766e}
+.notes{margin-top:26px;font-size:14px;color:#44546a;white-space:pre-wrap}
+.empty{color:#9aa8b8}
+@media (max-width:860px){main{grid-template-columns:1fr;padding:12px}.sheet{padding:22px 18px}.sheet .party{grid-template-columns:1fr}}
+@media print{body{background:#fff}header,.panel{display:none}main{display:block;padding:0}.wrap{overflow:visible}.sheet{box-shadow:none;max-width:none;border-radius:0}}
+</style>
+</head>
+<body>
+<header><h1>فاتورتي</h1><p>اكتب البيانات على اليمين، وتطلع لك فاتورة جاهزة للطباعة أو الإرسال.</p></header>
+<div style="max-width:1200px;margin:0 auto;padding:0 24px;text-align:left;font-size:13px"><a href="privacy.html" style="color:#0f766e">سياسة الخصوصية</a></div>
+<main>
+<section class="panel" aria-label="بيانات الفاتورة">
+<h2>البائع والعميل</h2>
+<label for="seller">اسم نشاطك</label><input id="seller" data-k="seller" autocomplete="organization">
+<label for="client">اسم العميل</label><input id="client" data-k="client">
+<div class="row3">
+<div><label for="no">رقم الفاتورة</label><input id="no" data-k="no"></div>
+<div><label for="date">التاريخ</label><input id="date" type="date" data-k="date"></div>
+<div><label for="cur">العملة</label><select id="cur" data-k="cur">
+<option value="SAR">ريال سعودي</option><option value="AED">درهم إماراتي</option><option value="KWD">دينار كويتي</option><option value="QAR">ريال قطري</option><option value="BHD">دينار بحريني</option><option value="OMR">ريال عماني</option><option value="EGP">جنيه مصري</option><option value="JOD">دينار أردني</option><option value="MAD">درهم مغربي</option><option value="USD">دولار</option></select></div>
+</div>
+<h2>البنود</h2>
+<div id="items"></div>
+<button type="button" id="add">إضافة بند</button>
+<h2>الضريبة والخصم</h2>
+<div class="row3">
+<div><label for="vat">ضريبة القيمة المضافة %</label><input id="vat" type="number" min="0" step="0.5" data-k="vat"></div>
+<div><label for="disc">خصم %</label><input id="disc" type="number" min="0" max="100" step="0.5" data-k="disc"></div>
+<div><label for="digits">الأرقام</label><select id="digits" data-k="digits"><option value="latn">123</option><option value="arab">١٢٣</option></select></div>
+</div>
+<label for="notes">ملاحظات أو بيانات التحويل</label><textarea id="notes" rows="3" data-k="notes"></textarea>
+<div class="bar">
+<button type="button" class="primary" id="print">طباعة / حفظ PDF</button>
+<a class="btn" id="wa" target="_blank" rel="noopener">إرسال واتساب</a>
+<button type="button" id="reset">فاتورة جديدة</button>
+</div>
+</section>
+<div class="wrap"><article class="sheet" id="sheet" aria-live="polite"></article></div>
+</main>
+<script>
+const CUR={SAR:'ر.س',AED:'د.إ',KWD:'د.ك',QAR:'ر.ق',BHD:'د.ب',OMR:'ر.ع',EGP:'ج.م',JOD:'د.أ',MAD:'د.م',USD:'$'};
+const DEC={KWD:3,BHD:3,OMR:3,JOD:3};
+const today=()=>new Date().toISOString().slice(0,10);
+const fresh=()=>({seller:'',client:'',no:'001',date:today(),cur:'SAR',vat:15,disc:0,digits:'latn',notes:'',items:[{d:'',q:1,p:0}]});
+let S=fresh();
+try{const raw=localStorage.getItem('fatoorati');if(raw){const o=JSON.parse(raw);if(o&&Array.isArray(o.items)&&o.items.length)S=Object.assign(fresh(),o)}}catch(e){}
+const $=s=>document.querySelector(s);
+const esc=t=>String(t).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const dg=s=>S.digits==='arab'?String(s).replace(/\d/g,d=>'٠١٢٣٤٥٦٧٨٩'[d]):String(s);
+const money=n=>{const d=DEC[S.cur]||2;return dg(new Intl.NumberFormat('en-US',{minimumFractionDigits:d,maximumFractionDigits:d}).format(n))+' '+CUR[S.cur]};
+const num=v=>{const x=parseFloat(v);return isFinite(x)?x:0};
+function calc(){const sub=S.items.reduce((a,i)=>a+num(i.q)*num(i.p),0);const disc=sub*num(S.disc)/100;const base=sub-disc;const vat=base*num(S.vat)/100;return{sub,disc,vat,total:base+vat}}
+function save(){try{localStorage.setItem('fatoorati',JSON.stringify(S))}catch(e){}}
+function sheet(){
+const t=calc();
+const rows=S.items.map(i=>`<tr><td>${i.d?esc(i.d):'<span class="empty">بند</span>'}</td><td class="n">${dg(num(i.q))}</td><td class="n">${money(num(i.p))}</td><td class="n">${money(num(i.q)*num(i.p))}</td></tr>`).join('');
+$('#sheet').innerHTML=`<div class="top"><div><h3>فاتورة</h3></div><div class="meta">رقم ${dg(esc(S.no))||'-'}<br>${dg(esc(S.date))}</div></div>
+<div class="party"><div><small>من</small><b>${S.seller?esc(S.seller):'<span class="empty">اسم نشاطك</span>'}</b></div><div><small>إلى</small><b>${S.client?esc(S.client):'<span class="empty">اسم العميل</span>'}</b></div></div>
+<table><thead><tr><th>البيان</th><th class="n">الكمية</th><th class="n">السعر</th><th class="n">الإجمالي</th></tr></thead><tbody>${rows}</tbody></table>
+<div class="tot"><div><span>المجموع</span><span>${money(t.sub)}</span></div>${num(S.disc)?`<div><span>الخصم (${dg(num(S.disc))}%)</span><span>- ${money(t.disc)}</span></div>`:''}<div><span>الضريبة (${dg(num(S.vat))}%)</span><span>${money(t.vat)}</span></div><div class="g"><span>الإجمالي المستحق</span><span>${money(t.total)}</span></div></div>
+${S.notes?`<div class="notes">${esc(S.notes)}</div>`:''}`;
+const msg=`فاتورة رقم ${dg(S.no)}\nمن: ${S.seller||'-'}\nإلى: ${S.client||'-'}\nالإجمالي المستحق: ${money(t.total)}\n${S.notes||''}`;
+$('#wa').href='https://wa.me/?text='+encodeURIComponent(msg);
+save();}
+function items(){
+$('#items').innerHTML=S.items.map((i,n)=>`<div class="item"><label for="d${n}">البيان</label><input id="d${n}" data-i="${n}" data-f="d" value="${esc(i.d)}">
+<div class="r"><div><label for="q${n}">الكمية</label><input id="q${n}" type="number" min="0" step="any" data-i="${n}" data-f="q" value="${esc(i.q)}"></div>
+<div><label for="p${n}">السعر</label><input id="p${n}" type="number" min="0" step="any" data-i="${n}" data-f="p" value="${esc(i.p)}"></div>
+<button type="button" class="del" data-del="${n}" ${S.items.length<2?'disabled':''} aria-label="حذف البند">حذف</button></div></div>`).join('')}
+function fields(){document.querySelectorAll('[data-k]').forEach(e=>{e.value=S[e.dataset.k]})}
+document.addEventListener('input',e=>{const t=e.target;
+if(t.dataset.k){S[t.dataset.k]=t.value;sheet()}
+else if(t.dataset.f){S.items[+t.dataset.i][t.dataset.f]=t.value;sheet()}});
+document.addEventListener('click',e=>{const t=e.target;
+if(t.dataset.del!==undefined&&S.items.length>1){S.items.splice(+t.dataset.del,1);items();sheet()}});
+$('#add').onclick=()=>{S.items.push({d:'',q:1,p:0});items();sheet();const l=document.querySelectorAll('.item input[data-f="d"]');l[l.length-1].focus()};
+$('#print').onclick=()=>window.print();
+$('#reset').onclick=()=>{const keep={seller:S.seller,cur:S.cur,vat:S.vat,digits:S.digits,notes:S.notes};const n=parseInt(S.no,10);S=Object.assign(fresh(),keep,{no:isFinite(n)?String(n+1).padStart(S.no.length,'0'):S.no});fields();items();sheet()};
+fields();items();sheet();
+</script>
+</body>
+</html>
